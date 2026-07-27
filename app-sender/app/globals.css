@@ -1,0 +1,261 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+body {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  margin-left: 15px;
+  margin-right: 15px;
+  padding: 0;
+  font-family: 'Open Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Alinha no topo */
+  height: 0 auto;
+  background-color: #282c34;
+  color: white;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid white;
+  flex-direction: column;
+  background-color: #333;
+  border-radius: 8px;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+.connection-status {
+  border-radius: 4px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: -8px;
+  padding: 6px 10px;
+  text-align: center;
+  width: 257px;
+}
+
+.connection-status.connected {
+  background-color: #16803a;
+}
+
+.connection-status.reconnecting {
+  background-color: #b45f06;
+}
+
+input, select, button {
+  margin-top: 10px;
+}
+
+input, select {
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+  width: 257px;
+  background-color: #fff;
+  border: 2px solid #000;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+select {
+  cursor: pointer;
+}
+
+textarea {
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  text-align: center;
+  width: 257px;
+  background-color: #fff;
+  border: 2px solid #000;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.tipo-preview {
+  color: #000;
+  background-color: #fff;
+  border: 2px solid #000;
+  border-radius: 4px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  font-weight: bold;
+  min-height: 126px;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 10px;
+  text-align: center;
+  white-space: pre-wrap;
+  width: 257px;
+}
+
+.tipo-preview-separator {
+  border-top: 3px solid #000;
+  margin: 10px 0;
+  width: 100%;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+button.limpar {
+  background-color: #ff0000;
+}
+
+button.patrocinadores {
+  background-color: #111;
+}
+
+.modal-backdrop {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.68);
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 20px;
+  position: fixed;
+  z-index: 1000;
+}
+
+.reset-modal {
+  background: #f4f4f4;
+  border: 2px solid #111;
+  border-radius: 8px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+  color: #111;
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  width: min(330px, 100%);
+}
+
+.reset-modal h2 {
+  font-size: 24px;
+  margin: 0;
+  text-align: center;
+}
+
+.reset-modal p {
+  font-size: 15px;
+  font-weight: bold;
+  margin: 10px 0 2px;
+  text-align: center;
+}
+
+.reset-modal input {
+  width: 100%;
+}
+
+.modal-error {
+  background: #ffd9d9;
+  border: 1px solid #cc0000;
+  border-radius: 4px;
+  color: #8b0000;
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 10px;
+  padding: 8px;
+  text-align: center;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.modal-actions button {
+  flex: 1;
+}
+
+button.modal-cancel {
+  background-color: #555;
+}
+
+.uppercase-input {
+  text-transform: uppercase;
+}
+
+hr {
+  border-top: 2px solid white;
+  width: 100%;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  input, select, textarea, button, .connection-status {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  button {
+    padding: 8px 16px;
+  }
+}

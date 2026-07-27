@@ -1,0 +1,85 @@
+.table {
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.table tbody {
+    height: 100%;
+}
+
+.table tr {
+    height: 20%;
+}
+
+.table th,
+.table td {
+    padding: 8px;
+    text-align: center;
+    /* Centraliza o texto horizontalmente */
+    vertical-align: middle;
+    /* Centraliza verticalmente */
+    border: 1px solid #000;
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+
+.blue-row {
+    background-color: #005bb5;
+    color: black;
+    /* opcional, para garantir contraste */
+}
+
+.light-blue-row {
+    background-color: #398EFF;
+    color: black;
+    /* opcional, para garantir contraste */
+
+}
+
+
+.highlight {
+    color: white;
+}
+
+
+.table-bordered {
+    border: 1px solid #000;
+    border-collapse: collapse;
+    width: 100%;
+    height: 100%;
+
+}
+
+.table-bordered th,
+.table-bordered td {
+    border: 1px solid #000;
+    padding: 8px;
+    /* Ajuste o padding conforme necessário */
+}
+
+.table-title {
+    color: white;
+}
+
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+input:focus {
+    outline: none;
+}
